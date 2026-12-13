@@ -1,0 +1,55 @@
+{
+  "name": "solhaus-mcp",
+  "version": "0.1.1",
+  "description": "Alias for @solhaus/mcp, the read-only Solana safety and onboarding MCP server.",
+  "license": "MIT",
+  "homepage": "https://solhaus.dev",
+  "bugs": {
+    "url": "https://github.com/vuolo/solhaus-mcp/issues"
+  },
+  "author": "solhaus (https://solhaus.dev)",
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "solana",
+    "mcp",
+    "model-context-protocol",
+    "ai-agents",
+    "security",
+    "rug-check",
+    "read-only"
+  ],
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vuolo/solhaus-mcp.git",
+    "directory": "packages/solhaus-mcp"
+  },
+  "main": "./index.js",
+  "types": "./index.d.ts",
+  "bin": {
+    "solhaus-mcp": "./bin/solhaus-mcp.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.js",
+      "default": "./index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "bin",
+    "index.js",
+    "index.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "dependencies": {
+    "@solhaus/mcp": "0.1.1"
+  }
+}

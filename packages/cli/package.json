@@ -1,0 +1,56 @@
+{
+  "name": "@solhaus/cli",
+  "version": "0.1.1",
+  "description": "The solhaus command line. Runs the read-only Solana safety MCP server over stdio or HTTP.",
+  "license": "MIT",
+  "homepage": "https://solhaus.dev",
+  "bugs": {
+    "url": "https://github.com/vuolo/solhaus-mcp/issues"
+  },
+  "author": "solhaus (https://solhaus.dev)",
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "solana",
+    "mcp",
+    "model-context-protocol",
+    "ai-agents",
+    "security",
+    "rug-check",
+    "read-only"
+  ],
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vuolo/solhaus-mcp.git",
+    "directory": "packages/cli"
+  },
+  "main": "./index.js",
+  "types": "./index.d.ts",
+  "bin": {
+    "solhaus": "./bin/solhaus.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.js",
+      "default": "./index.js"
+    },
+    "./bin": "./bin/solhaus.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "bin",
+    "index.js",
+    "index.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "dependencies": {
+    "@solhaus/mcp": "0.1.1"
+  }
+}
